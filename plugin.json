@@ -1,0 +1,17 @@
+{
+  "name": "pmg-customer-discovery-mom-test",
+  "displayName": "Conducting Unbiased Customer Discovery Interviews Using The Mom Test (Phỏng vấn khám phá khách hàng không thiên lệch theo phương pháp The Mom Test)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pmg-customer-discovery-mom-test",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Conducting Unbiased Customer Discovery Interviews Using The Mom Test | Phỏng vấn khám phá khách hàng không thiên lệch theo phương pháp The Mom Test - Lập kế hoạch và tổng hợp phỏng vấn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pmg-customer-discovery-mom-test (Phỏng vấn khám phá khách hàng không thiên lệch theo phương pháp The Mom Test) to my current task",
+    "Validate inputs and checklist for pmg-customer-discovery-mom-test"
+  ]
+}
